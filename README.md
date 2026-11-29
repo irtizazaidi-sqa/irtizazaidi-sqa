@@ -3,6 +3,7 @@
 Junior SQA Engineer in Karachi. I test web applications, APIs and mobile apps.
 
 **Skills:** Manual Testing, Regression, Cross-Browser, API Testing (Postman), Jira, Figma
+
 **Planning to learn:** Selenium with Python, so my computer can finally click buttons for me
 
 ## Projects
